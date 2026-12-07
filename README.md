@@ -50,5 +50,8 @@ Este projeto foi desenvolvido para praticar o **consumo de APIs REST** com Pytho
 ## 👨‍💻 Autor
 
 **Rafael Souza de Pinho**
+
+
+**Meu Linktree**
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/rafaelsouzapinho)
 
